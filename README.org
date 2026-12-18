@@ -4,7 +4,7 @@ Implementations of various manifold mesh algorithms
 
 |---------+--------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/manifolds.git |
-| commit  | eaecb0f                                          |
+| commit  | 91a89c2                                          |
 | systems | manifolds                                        |
 |---------+--------------------------------------------------|
    
